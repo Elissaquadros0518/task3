@@ -1,0 +1,39 @@
+body{
+    background-color: #ffbbbb;
+}
+.head{
+    color: darkblue;
+}
+#bglime{
+    background-color: lime;
+}
+
+p{
+    color: white;
+}
+#para{
+    color: green;
+}
+#para span{
+    color: black;
+    font-size: 30px;
+}
+
+b {
+    color:blue;
+    background-color: rgb(200, 255, 0);
+    
+}
+c {
+    color:blue;
+    background-color: rgba(0, 0, 255, 0.349);
+}
+
+
+blue {
+    color: blue;
+}
+
+red {
+    color: red;
+}
